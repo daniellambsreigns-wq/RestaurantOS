@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+pyjwt
+bcrypt
+psycopg[binary]
+pytest
+httpx
+python-multipart
